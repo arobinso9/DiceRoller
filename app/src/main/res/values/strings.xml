@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dice Roller</string>
+    <string name="choose_dice_instruction">Please choose the number of dice:</string>
+    <string name="roll_result">Roll Result: %1$d</string>
+    <string name="one_die">1 Die</string>
+    <string name="two_dice">2 Dice</string>
+    <string name="roll_dice">Roll Dice</string>
+    <string name="show_history">Show History</string>
+    <string name="clear_history">Clear History</string>
+    <string name="about">About</string>
+    <string name="history_title">History</string>
+    <string name="history_dialog_title">History</string>
+    <string name="error_select_dice">Please select either one or two dice before rolling!</string>
+    <string name="about_text">Dice Roller App - Aviva Robinson - MCOO 255 Summer 25</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="error_app_init">Error initializing app: %1$s</string>
+    <string name="error_ui_not_init">UI not initialized</string>
+    <string name="error_rolling_dice">Error rolling dice: %1$s</string>
+    <string name="error_menu">Menu error: %1$s</string>
+    <string name="dice_input_hint">Number of dice (1-2)</string>
+</resources>

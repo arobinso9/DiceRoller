@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="@dimen/padding_standard">
+
+    <!-- Instruction TextView with tertiary color -->
+    <TextView
+        android:id="@+id/instructionTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/choose_dice_instruction"
+        android:textSize="@dimen/text_size_instruction"
+        android:textColor="?attr/colorTertiary"
+        android:textStyle="bold"
+        android:layout_marginBottom="@dimen/margin_medium"
+        android:gravity="center" />
+
+    <!-- Radio Button Group for dice selection -->
+    <RadioGroup
+        android:id="@+id/diceRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_large">
+
+        <RadioButton
+            android:id="@+id/oneDieRadio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/one_die"
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="?attr/colorTertiary"
+            android:textStyle="bold"
+            android:layout_marginEnd="@dimen/margin_large"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/twoDiceRadio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/two_dice"
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="?attr/colorTertiary"
+            android:textStyle="bold" />
+
+    </RadioGroup>
+
+    <!-- Alternative: TextInputLayout for number input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/diceInputLayout"
+        android:layout_width="@dimen/input_layout_width"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_large"
+        android:hint="@string/dice_input_hint"
+        android:visibility="gone"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/diceInputEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/text_size_medium" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Output TextView with secondary color -->
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="@dimen/text_size_result"
+        android:textColor="?attr/colorSecondary"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:freezesText="true" />
+
+</LinearLayout>

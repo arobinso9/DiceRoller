@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M24,24 m-24,0 a24,24 0,1,0 48,0 a24,24 0,1,0 -48,0" />
+    
+    <!-- Dice background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,14h20v20h-20z"
+        android:strokeColor="#1C1B1F"
+        android:strokeWidth="2" />
+
+    <!-- Five dots arranged like on a die -->
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M18,18 m-1.5,0 a1.5,1.5 0,1,0 3,0 a1.5,1.5 0,1,0 -3,0" />
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M30,18 m-1.5,0 a1.5,1.5 0,1,0 3,0 a1.5,1.5 0,1,0 -3,0" />
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M24,24 m-1.5,0 a1.5,1.5 0,1,0 3,0 a1.5,1.5 0,1,0 -3,0" />
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M18,30 m-1.5,0 a1.5,1.5 0,1,0 3,0 a1.5,1.5 0,1,0 -3,0" />
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M30,30 m-1.5,0 a1.5,1.5 0,1,0 3,0 a1.5,1.5 0,1,0 -3,0" />
+
+</vector>
